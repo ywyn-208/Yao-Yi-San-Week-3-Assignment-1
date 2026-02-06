@@ -1,0 +1,34 @@
+[
+  {
+    "url": "https://www.nytimes.com/2026/01/01/article1.html",
+    "title": "Test &amp; Title&nbsp;",
+    "content": "Content with extra   spaces and <b>HTML</b>.\\n\\nMore text.",
+    "published": "Jan 1, 2026"
+  },
+  {
+    "url": "invalid_url",
+    "title": "",
+    "content": "Short content",
+    "published": "2026-01-02"
+  },
+  {
+    "url": "https://www.nytimes.com/2026/02/03/article3.html",
+    "title": "Good Title",
+    "content": "This is sufficiently long content with over 120 characters to pass validation. Let's add more text to ensure it's long enough.",
+    "published": "2026/02/03"
+  },
+  {
+    "url": "http://no.com",
+    "title": "No Content",
+    "content": "",
+    "published": null
+  },
+  {
+    "url": "https://cafe.com",
+    "title": "Special chars Caf\u00e9",
+    "content": "Content with special chars: Caf\u00e9 au lait.",
+    "published": "invalid date"
+  }
+]
+
+

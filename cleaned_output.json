@@ -1,0 +1,11 @@
+{
+    "generated_at": "2026-02-04T12:20:28Z",
+    "articles": [
+        {
+            "url": "https://www.nytimes.com/2026/02/03/article3.html",
+            "title": "Good Title",
+            "content": "This is sufficiently long content with over 120 characters to pass validation. Let's add more text to ensure it's long enough.",
+            "published": "2026-02-03T00:00:00Z"
+        }
+    ]
+}

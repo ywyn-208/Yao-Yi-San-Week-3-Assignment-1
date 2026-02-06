@@ -1,0 +1,16 @@
+Total records processed: 5
+Valid records: 1
+Invalid records: 4
+
+Completeness percentage per field:
+url: 100.00%
+title: 100.00%
+content: 100.00%
+published: 80.00%
+
+Common validation failures:
+Content too short (<120 chars): 4
+Missing or empty title: 1
+Invalid URL format: 1
+Missing or empty content: 1
+Missing published date: 2
